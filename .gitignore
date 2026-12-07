@@ -1,0 +1,7 @@
+/target/
+/nbproject/private/
+*.class
+*.log
+.env
+
+/data/
